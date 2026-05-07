@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"
+      xmlns:th="http://www.thymeleaf.org">
+
+<body>
+<header th:fragment="header">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+
+            <a class="navbar-brand"
+               th:href="@{/}">
+                IT Lab Manager
+            </a>
+
+            <div>
+                <a class="btn btn-light"
+                   th:href="@{/borrow/admin}">
+                    Admin
+                </a>
+            </div>
+
+        </div>
+    </nav>
+
+</header>
+</body>
+</html>
